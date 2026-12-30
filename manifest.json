@@ -1,0 +1,25 @@
+{
+  "name": "GitTermal",
+  "short_name": "GitTermal",
+  "description": "Terminal code editor",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b10",
+  "theme_color": "#0b0b10",
+  "icons": [
+    {
+      "src": "https://i.pinimg.com/736x/9e/33/5b/9e335b87fed7ed2df620cd40a09bc2e5.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.pinimg.com/736x/9e/33/5b/9e335b87fed7ed2df620cd40a09bc2e5.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
